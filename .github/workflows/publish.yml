@@ -20,7 +20,9 @@ jobs:
             echo "build-${build} já publicado"
             exit 0
           fi
-          gh release create "build-${build}" cifrando.dmg icon.png \
+          assets="cifrando.dmg icon.png"
+          if [ -f Cifrando.app.tar.gz ] && [ -f latest.json ]; then assets="$assets Cifrando.app.tar.gz latest.json"; fi
+          gh release create "build-${build}" $assets \
             --target main \
             --title "Cifrando 1.0.${build}" \
             --notes "App para Mac (Apple Silicon). Abra o .dmg, arraste o Cifrando para Aplicativos e, na primeira vez, libere em Ajustes do Sistema → Privacidade e Segurança → Abrir mesmo assim." \

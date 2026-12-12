@@ -1,0 +1,11 @@
+{
+  "version": "1.0.76",
+  "notes": "Cifrando 1.0.76",
+  "pub_date": "2026-12-12T14:54:47.934Z",
+  "platforms": {
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSaDZoQm9JQ0VTc3UrTkpVVzBxU0dUTzBxWUpXRXB2QWtRY3NlNWVFbmx4SU1qMUZHSndYbHo4bExYMWExazAzUGl4THdIOVNsWmlpV3JqdElSbllsb2VGUVpjYUFJSHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDg3Mjg3CWZpbGU6Q2lmcmFuZG8uYXBwLnRhci5negl2ZXJzaW9uOjEuMC43NgphRUhuYWxiY2JpcFVnNUdGYXk0MWhDaFNYTmpLcDhTWksxNmJwM1FIZHlmajdheGxMYlZFL2xscDM5T1B4Sk1XU3VFMkJlamtHVUZQbEFUOU1LRDJCQT09Cg==",
+      "url": "https://github.com/galenomoon/cifrando-mac-releases/releases/download/build-76/Cifrando.app.tar.gz"
+    }
+  }
+}

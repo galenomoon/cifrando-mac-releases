@@ -25,5 +25,5 @@ jobs:
           gh release create "build-${build}" $assets \
             --target main \
             --title "Cifrando 1.0.${build}" \
-            --notes "App para Mac (Apple Silicon). Abra o .dmg, arraste o Cifrando para Aplicativos e, na primeira vez, libere em Ajustes do Sistema → Privacidade e Segurança → Abrir mesmo assim." \
+            --notes "App para Mac (Apple Silicon). Abra o .dmg, arraste o Cifrando para Aplicativos e, na primeira vez, libere em Ajustes do Sistema → Privacidade e Segurança → Abrir mesmo assim. Outras plataformas e novidades: https://cifrando.vercel.app/baixar" \
             --latest
